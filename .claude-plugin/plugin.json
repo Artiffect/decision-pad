@@ -1,0 +1,6 @@
+{
+  "name": "decision-pad",
+  "version": "0.1.0",
+  "description": "Decision panel with Decide, Changes and Context tabs",
+  "types": "./types/index.d.ts"
+}

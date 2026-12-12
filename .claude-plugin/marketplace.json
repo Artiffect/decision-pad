@@ -1,0 +1,5 @@
+{
+  "name": "decision-pad",
+  "owner": { "name": "Artiffect" },
+  "plugins": [{ "name": "decision-pad", "source": "./" }]
+}
